@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "TMDL Discussion"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2e827848-6637-4306-b4bc-f28f8e919254"
+  }
+}
